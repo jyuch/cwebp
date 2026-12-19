@@ -7,7 +7,7 @@ edition = "2024"
 anyhow = { version = "1", features = ["backtrace", "std"] }
 clap = { version = "4", features = ["derive"] }
 image = { version = "0.25", features = ["webp"] }
-walkdir = "2"
+walkdir = "3"
 indicatif = "0.18"
 
 # Windows‑specific dependency with required feature
